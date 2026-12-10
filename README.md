@@ -1,6 +1,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-# Binance Public API Swagger
+# Binance Public API Swagger - Deprecated
+
+This repository is deprecated. If you want to access the API YAML schemas for Binance APIs, please download them directly from the [Binance documentation](https://developers.binance.com/en/docs/introduction). Go to the [API Reference](https://developers.binance.com/en/docs/catalog), select a product API, and click **Download schema**.
+
 [Swagger](https://swagger.io/) is a set of tools around OpenAPI Specification that can help you design, build, document and consume REST APIs.
 
 Binance now offers a YAML collection file on [Binance Public Spot API](https://binance-docs.github.io/apidocs/spot/en/#change-log) to help developers' consulting of each endpoint through an interactive API documentation via Swagger UI.
